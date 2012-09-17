@@ -18,9 +18,6 @@ Follow these steps to becoming a Magento contributor:
     By email:
     Scan and email the document to contributor-mca@magento.com
 
-    By fax:
-    (310) xxx-xxxx
-
     By snail mail:
     Magento
     Attn: Magento Contributor
