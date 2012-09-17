@@ -20,6 +20,10 @@ By contributing to the Magento 2 open source project, you will:
 ### GET STARTED
 
 We welcome your contributions and your feedback to this project is very valuable to us. We're rejoiced to have you join the Magento ecosystem and look forward to you contributions!
+
+### WIKI PAGES
+
+* [Contributor License Agreement](https://github.com/magento/magento2/wiki/Contributor-License-Agreement)
  
 ### USEFUL LINKS
  
