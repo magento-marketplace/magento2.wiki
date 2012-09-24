@@ -19,7 +19,7 @@ Before submitting any code for consideration, ensure successful testing wherever
 
 ## Code Contribution Acceptance Steps
 
-1. Search current [listed issues](https://github.com/magento/magento2/issues) (open or closed) for similar proposals or intended contribution before starting work on a new contribution.
+1. Search current [listed issues](https://github.com/magento/magento2/issues) (open or closed) for similar proposals of intended contribution before starting work on a new contribution.
 1. Review and sign the Contributor License Agreement <link> if this is your first time contributing to Magento 2 project.
 1. Create and test your work.
 1. Fork the Magento 2 repository according to [github's Fork A Repo instructions](https://help.github.com/articles/fork-a-repo) and when you are ready to send us a Pull Request – follow [github's Using Pull Requests instructions](https://help.github.com/articles/using-pull-requests).
