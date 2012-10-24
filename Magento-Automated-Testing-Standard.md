@@ -53,7 +53,7 @@ Code to cover:
 * legacy code modifications must be covered, but if impossible -- replace with "surrogate" integration tests
 
 Expected coverage: 
-* must cover all methods in a class 
+* must cover all methods (100% lines of code) in a class 
 * should cover 100% of lines and argument combinations 
 
 ### 3. Integration Tests 
