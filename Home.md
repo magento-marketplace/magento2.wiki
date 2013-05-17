@@ -28,7 +28,6 @@ We welcome your contributions and your feedback to this project is very valuable
  
 ### USEFUL LINKS
  
-* [Magento 2 Project](https://wiki.magento.com/display/MAGE2PROJECT/Magento+Project+Documentation)
 * [Magento 2 Product Documentation](https://wiki.magento.com/display/MAGE2DOC/Magento+2+Product+Documentation)
 * [Developer's Guide](https://wiki.magento.com/display/MAGE2DOC/Developer%27s+Guide)
  
