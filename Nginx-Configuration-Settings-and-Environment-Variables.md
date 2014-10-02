@@ -5,6 +5,15 @@ For site a site "example.com" create a copy of `</etc/nginx/sites-available/defa
 
 Then modify the new file with text editor and modify the following lines:
 ```
+location /setup {
+try_files $uri $uri/ @setuphandler;
+}
+
+# Rewrite Setup's Internal Requests
+location @setuphandler {
+rewrite /setup /setup/index.php;
+}
+
 location / {
     try_files $uri $uri/ @handler;
 }
