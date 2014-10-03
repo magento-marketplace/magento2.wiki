@@ -3,7 +3,7 @@ Magento 2 can be installed on Nginx, and the following configuration settings ar
 
 For site a site "example.com" create a copy of `</etc/nginx/sites-available/default as /etc/nginx/sites-available/example.com>`
 
-Then modify the new file with text editor and modify the following lines:
+Add the following lines:
 ```
 location /setup {
 try_files $uri $uri/ @setuphandler;
@@ -17,9 +17,7 @@ rewrite /setup /setup/index.php;
 location / {
     try_files $uri $uri/ @handler;
 }
-```
-and add the following lines:
-```
+
  # Rewrite Internal Requests
  location @handler {
          rewrite / /index.php;
