@@ -23,7 +23,6 @@ We welcome your contributions and your feedback to this project is very valuable
 
 ### WIKI PAGES
 
-* [Contributor License Agreement](https://github.com/magento/magento2/wiki/Contributor-License-Agreement)
 * [Contribution Guide](https://github.com/magento/magento2/wiki/Contribution-Guide)
  
 ### USEFUL LINKS
