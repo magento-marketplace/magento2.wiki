@@ -21,5 +21,7 @@ server {
 ```
 If required, developer mode can be enabled using the following variable 
 
+```
 # Magento 2 Developer mode 
 set $MAGE_MODE developer;
+```
