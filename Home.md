@@ -2,7 +2,7 @@
  
 ### WHAT IS MAGENTO
 
-[Magento](http://www.magentocommerce.com/) is an open source, enterprise-class eCommerce platform with 100,000+ merchants using it worldwide. More than a 1,000 Magento stores come online every day! These merchants depend heavily on the ecosystem of third-party developers, such as you, to build Magento implementations, customizations, and extensions. The successful developers in Magento’s vibrant ecosystem have a strong knowledge of the Magento platform as well as eCommerce. Check out [Magento](http://www.magentocommerce.com/) to learn more about the platform. 
+[Magento](http://www.magento.com/) is an open source, enterprise-class eCommerce platform with 100,000+ merchants using it worldwide. More than a 1,000 Magento stores come online every day! These merchants depend heavily on the ecosystem of third-party developers, such as you, to build Magento implementations, customizations, and extensions. The successful developers in Magento's vibrant ecosystem have a strong knowledge of the Magento platform as well as eCommerce. Check out [Magento](http://www.magento.com/) to learn more about the platform. 
 
 ### WHAT IS MAGENTO 2
 
@@ -21,13 +21,10 @@ By contributing to the Magento 2 open source project, you will:
 
 We welcome your contributions and your feedback to this project is very valuable to us. We're rejoiced to have you join the Magento ecosystem and look forward to you contributions!
 
-### WIKI PAGES
-
-* [Contribution Guide](https://github.com/magento/magento2/wiki/Contribution-Guide)
  
 ### USEFUL LINKS
+
+* [Contributor's Guide](http://devdocs.magento.com/guides/v1.0/contributor-guide/CONTRIBUTING.html)
+* [Magento 2 Product Documentation](http://devdocs.magento.com/)
  
-* [Magento 2 Product Documentation](https://wiki.magento.com/display/MAGE2DOC/Magento+2+Product+Documentation)
-* [Developer's Guide](https://wiki.magento.com/display/MAGE2DOC/Developer%27s+Guide)
- 
-> Disclaimer: Magento 2 is currently at development stage. The information contained herein is subject to change without notice and is not warranted to be error-free. The software and documentation provided WITHOUT ANY WARRANTY and it is NOT intended for commercial applications and may be used at your own risk. 
+> Disclaimer: Magento 2 is currently at development stage. The information contained herein is subject to change without notice and is not warranted to be error-free. The software and documentation is provided WITHOUT ANY WARRANTY and it is NOT intended for commercial applications and may be used at your own risk. 
