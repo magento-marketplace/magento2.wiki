@@ -24,7 +24,7 @@ We welcome your contributions and your feedback to this project is very valuable
  
 ### USEFUL LINKS
 
-* [Contributor's Guide](http://devdocs.magento.com/guides/v1.0/contributor-guide/CONTRIBUTING.html)
+* [Contributor's Guide](http://devdocs.magento.com/guides/v2.0/contributor-guide/contributing.html)
 * [Magento 2 Product Documentation](http://devdocs.magento.com/)
  
 > Disclaimer: Magento 2 is currently at development stage. The information contained herein is subject to change without notice and is not warranted to be error-free. The software and documentation is provided WITHOUT ANY WARRANTY and it is NOT intended for commercial applications and may be used at your own risk. 
